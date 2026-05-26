@@ -1,0 +1,16 @@
+{
+  "testEnvironment":    "node",
+  "testTimeout":        30000,
+  "verbose":            true,
+  "forceExit":          true,
+  "detectOpenHandles":  true,
+  "testPathPattern":    "__tests__",
+  "collectCoverageFrom":["routes/**/*.js","middleware/**/*.js","models/**/*.js"],
+  "coverageDirectory":  "coverage",
+  "coverageReporters":  ["text","lcov","html"],
+  "coverageThreshold":  {
+    "global": { "branches": 60, "functions": 65, "lines": 65, "statements": 65 }
+  },
+  "globalSetup":     "./__tests__/setup.js",
+  "globalTeardown":  "./__tests__/teardown.js"
+}
